@@ -1,0 +1,63 @@
+
+@media (prefers-reduced-motion: no-preference) {
+    * {
+        scroll-behavior: smooth;
+    }
+}
+
+/* Extra small devices (phones, 600px and down) */
+@media only screen and (max-width: 600px) {}
+
+/* Small devices (portrait tablets and large phones, 600px and up) */
+@media only screen and (min-width: 600px) {}
+
+/* Medium devices (landscape tablets, 768px and up) */
+@media only screen and (min-width: 768px) {}
+
+/* Large devices (laptops/desktops, 992px and up) */
+@media only screen and (min-width: 992px) {}
+
+/* Extra large devices (large laptops and desktops, 1200px and up) */
+@media only screen and (min-width: 1200px) {}
+
+:root {
+    --bg-main: rgba(255, 255, 255, 0);
+    --bg-sub: rgba(255, 255, 255, 0);
+    --accent-main: rgba(255, 255, 255, 0);
+    --accent-sub: rgba(255, 255, 255, 0);
+    --text-main: rgba(255, 255, 255, 0);
+    --text-sub: rgba(255, 255, 255, 0);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.frame {
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    justify-content: center;
+}
+.control-group-1 {
+    flex-flow: row;
+}
+
+.break-group, .session-group {
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.button-container {
+    flex-flow: row;
+}
